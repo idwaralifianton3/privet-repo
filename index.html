@@ -21,7 +21,7 @@ Balasan jawab(String perintah) {
   } else if (_mengandung(p, ['siapa kamu', 'kamu siapa', 'who are you'])) {
     return const Balasan('Saya Moli, asisten pribadi kamu');
   } else if (_mengandung(
-      p, ['bersedih', 'sad', 'down', 'diuji', 'banyak masalah', 'sedih'])) {
+      p, ['bersedih', 'cerita', 'crita', 'negatif', 'sad', 'down', 'diuji', 'banyak masalah', 'sedih'])) {
     return Balasan(acak(sedih));
   } else if (p.contains('motivasi')) {
     return Balasan(acak(motivasi));
